@@ -1,12 +1,11 @@
-[file content begin]
+# requirements.txt
 Flask==2.3.3
 Flask-CORS==4.0.0
 pymongo==4.5.0
-PyJWT==2.8.0
-Werkzeug==2.3.7
 python-dotenv==1.0.0
-google-generativeai==0.3.0
-Pillow==10.0.0
+PyJWT==2.8.0
+google-generativeai==0.7.1
+Pillow==11.0.0
 PyPDF2==3.0.1
-python-docx==1.1.0
-[file content end]
+python-docx==0.8.11
+werkzeug==2.3.7
